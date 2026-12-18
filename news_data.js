@@ -1,6 +1,11 @@
 const NEWS_ITEMS = [
   {
     date: "December 2026",
+    content: "We have released <a href='https://google.github.io/GNM/' target='_blank' style='color: var(--primary-color); font-weight: 500; text-decoration: none;'>GNM Head Prediction</a> — our open-source perception stack for reconstructing 3D GNM head meshes and OpenXR blendshapes from unconstrained images and monocular video!",
+    isNew: true
+  },
+  {
+    date: "December 2026",
     content: "We are presenting a paper at NeurIPS 2026 in Sydney, Australia!",
     isNew: true
   },
